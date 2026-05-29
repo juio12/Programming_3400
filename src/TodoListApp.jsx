@@ -10,9 +10,11 @@ import TodoList from './components/TodoList.jsx'
 
 class Todo {
   constructor(text) {
-    this.id = Date.now(); //id: 고유의 값. new Date().getTime()
-    this.text = text;     //할일 내용
-    this.isCompleted = false; //완료 여부: 미완
+    this.id = Date.now();
+    this.text = text;
+    this.isCompleted = false;
+    const today = new Date();
+    this.date = `${today.getFullYear()}년 ${today.getMonth() + 1}월 ${today.getDate()}일`;
   }
 }
 const TODOS_STORAGE_KEY = "todos";

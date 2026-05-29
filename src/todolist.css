@@ -11,6 +11,16 @@
 .todo__title {
     font-size: 2rem;
 }
+.todo__date {
+    font-size: 1rem;
+    color: #888;
+    margin-top: 4px;
+}
+.todo__item-date {
+    font-size: 0.75rem;
+    color: #aaa;
+    margin-left: 28px;
+}
 .todo__form {
     margin-bottom: 10px;
     padding: 10px;

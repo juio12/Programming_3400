@@ -28,11 +28,14 @@ export default function TodoItem({ todo, toggleTodo, deleteTodo, editTodo }) {
         <li className={`todo__item${todo.isCompleted ? " todo__item--complete" : ""}`}>
             {/* 수정중이 아니면 */}
             {!isEditing &&
-                <Checkbox
-                    id={todo.id}
-                    onChange={() => toggleTodo(todo.id)}
-                    checked={todo.isCompleted}
-                >{todo.text}</Checkbox>
+                <div style={{ flex: 1 }}>
+                    <Checkbox
+                        id={todo.id}
+                        onChange={() => toggleTodo(todo.id)}
+                        checked={todo.isCompleted}
+                    >{todo.text}</Checkbox>
+                    <span className="todo__item-date">{todo.date}</span>
+                </div>
             }
             {/* 수정중이면 */}
             {isEditing &&

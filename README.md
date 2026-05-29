@@ -40,3 +40,7 @@ npm create vite@latest .
     <Link to="/"></Link>
     ```
 - `useNavigate()`
+- 3416 최주희 1-1	날짜 표시?	★	Date, 컴포넌트 렌더링
+- 3416 최주희 1-2	배경색	★	useState, CSS class/style 변경
+- 3416 최주희 2-6	마감일 지정	★★	<input type="date">, todo 수정
+- 3416 최주희 3-1	추가할 때 맨 위에 표시 하자	★	addTodo() 수정
